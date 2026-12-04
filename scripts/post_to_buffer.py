@@ -152,6 +152,20 @@ def main():
     if MODE == "status":
         info = status_mode()
         json.dump(info, open("debug/status.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        # 週次の記録：取得日ごとに1投稿1行で追記（data/sns_kpi.csv）
+        os.makedirs("data", exist_ok=True)
+        path = "data/sns_kpi.csv"
+        cols = ["checked_at", "post_key", "channel", "status", "error", "impressions", "views", "reach",
+                "reactions", "comments", "shares", "saves", "follows", "clicks", "avg_watch_sec"]
+        new = not os.path.exists(path)
+        with open(path, "a", encoding="utf-8") as f:
+            if new: f.write(",".join(cols) + "\n")
+            for key, p in info.get("posts", {}).items():
+                m = {x["type"]: x["value"] for x in (p.get("metrics") or [])}
+                err = ((p.get("error") or {}).get("message") or p.get("error_reading") or "").replace(",", " ").replace("\n", " ")[:120]
+                row = [info["checked_at"][:16], key, key[11:], p.get("status", ""), err] + \
+                      [str(m.get(k, "")) for k in ["impressions", "views", "reach", "reactions", "comments", "shares", "saves", "follows", "clicks", "averageTimeWatched"]]
+                f.write(",".join(row) + "\n")
         print(json.dumps(info, ensure_ascii=False)[:3000]); return
     if MODE == "publish_now":
         # 予約済みの「対象日」の投稿を今すぐ公開し、記録の日付を今日に付け替える
