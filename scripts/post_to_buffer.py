@@ -72,6 +72,59 @@ def build_today(lib, state, today):
         out.append((ch, r[ch], r["video"], r["short"]))
     return out
 
+
+def _tstr(t):
+    if t["kind"] == "NON_NULL": return _tstr(t["ofType"]) + "!"
+    if t["kind"] == "LIST": return "[" + _tstr(t["ofType"]) + "]"
+    return t["name"]
+
+def _inner(t):
+    while t.get("ofType"): t = t["ofType"]
+    return t
+
+TQ = "type{ kind name ofType{ kind name ofType{ kind name ofType{ kind name } } } }"
+
+def _fields(tname):
+    r = gql("query($n:String!){ __type(name:$n){ fields{ name args{ name } %s } inputFields{ name %s } } }" % (TQ, TQ), {"n": tname})["__type"] or {}
+    return r.get("fields") or r.get("inputFields") or []
+
+def status_mode():
+    """読み取り専用：予約した各投稿の状態（公開済み・失敗など）を Buffer から読む"""
+    out = {"checked_at": dt.datetime.now(JST).isoformat()}
+    qf = gql("{ __schema { queryType { fields { name args { name %s } %s } } } }" % (TQ, TQ))["__schema"]["queryType"]["fields"]
+    out["query_fields"] = [f["name"] for f in qf]
+    pf = next((f for f in qf if f["name"] == "post"), None)
+    if not pf:
+        out["note"] = "post クエリがありません"; return out
+    ptype = _inner(pf["type"])["name"]
+    sel = []
+    for f in _fields(ptype):
+        k = _inner(f["type"])
+        if f.get("args"): continue
+        if k["kind"] in ("SCALAR", "ENUM"):
+            sel.append(f["name"])
+        elif k["kind"] == "OBJECT" and f["name"].lower() in ("error", "errors", "statistics", "metrics", "channel"):
+            subs = [g["name"] for g in _fields(k["name"]) if _inner(g["type"])["kind"] in ("SCALAR", "ENUM") and not g.get("args")]
+            if subs: sel.append(f["name"] + "{ " + " ".join(subs[:15]) + " }")
+    out["post_fields"] = sel
+    a = pf["args"][0]
+    vt = _tstr(a["type"])
+    inner = _inner(a["type"])
+    if inner["kind"] == "INPUT_OBJECT":
+        mk = lambda i: {a["name"]: {"id": i}}
+    else:
+        mk = lambda i: {a["name"]: i}
+    q = "query($v:%s){ post(%s:$v){ %s } }" % (vt, a["name"], " ".join(sel))
+    state = load("posts/sent.json", {})
+    res = {}
+    for key, pid in state.get("done", {}).items():
+        try:
+            res[key] = gql(q, {"v": mk(pid)[a["name"]]})["post"]
+        except Exception as e:
+            res[key] = {"error_reading": str(e)[:300]}
+    out["posts"] = res
+    return out
+
 def main():
     if not KEY:
         sys.exit("BUFFER_API_KEY が設定されていません（Settings → Secrets → Actions）")
@@ -95,6 +148,10 @@ def main():
             except Exception as e:
                 info["types"][n] = {"error": str(e)[:300]}
         json.dump(info, open("debug/discover.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(json.dumps(info, ensure_ascii=False)[:3000]); return
+    if MODE == "status":
+        info = status_mode()
+        json.dump(info, open("debug/status.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(json.dumps(info, ensure_ascii=False)[:3000]); return
     if MODE == "publish_now":
         # 予約済みの「対象日」の投稿を今すぐ公開し、記録の日付を今日に付け替える
