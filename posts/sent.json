@@ -41,7 +41,10 @@
   "2026-12-10-instagram": "6b1a8406492fc5dd49bc45e8",
   "2026-12-10-tiktok": "6b1a8407b999e87ed7de13b5",
   "2026-12-11-x": "6b1bd53be028284d39954664",
-  "2026-12-11-instagram": "6b1bd53cbaead1aa1bfcf402"
+  "2026-12-11-instagram": "6b1bd53cbaead1aa1bfcf402",
+  "2026-12-12-x": "6b1d21f0eb81417f37019e8b",
+  "2026-12-12-instagram": "6b1d21f1f30f22d706bd19f0",
+  "2026-12-12-tiktok": "6b1d21f1bc9ba00e325d4056"
  },
  "used_reels": {
   "tiktok": [
@@ -56,7 +59,8 @@
    "V06",
    "S04",
    "V07",
-   "K01"
+   "K01",
+   "S05"
   ],
   "instagram": [
    "S01",
@@ -70,7 +74,8 @@
    "V06",
    "S04",
    "V07",
-   "K01"
+   "K01",
+   "S05"
   ]
  }
 }
