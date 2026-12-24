@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T10:37:05.698795+09:00",
+ "checked_at": "2026-12-24T10:45:02.815081+09:00",
  "query_fields": [
   "account",
   "assets",
@@ -317,7 +317,7 @@
      "value": 3
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.362Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-25T12:18:25.000Z",
@@ -327,7 +327,7 @@
    "text": "はじめまして、桜崎家の七姉妹です🌙\n長女の琴音から七女の莉子まで、夜に寄りそう作業用BGMを届けます。\n3時間のフルバージョンはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #lofi #勉強用BGM #チルBGM",
    "via": "buffer",
    "createdAt": "2026-11-25T09:54:58.492Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.362Z"
   },
   "2026-11-25-tiktok": {
    "id": "6b06d05e97b445a044f05e90",
@@ -460,7 +460,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.803Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-25T12:22:01.126Z",
@@ -470,7 +470,7 @@
    "text": "雨の夜、窓をたたく音と低いベース🌧 フルの3時間はYouTube「夜更けの低音」で #作業用BGM #lofi #勉強用BGM ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-11-25T12:11:10.521Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.803Z"
   },
   "2026-11-26-x": {
    "id": "6b080771ed9dce3bdafce308",
@@ -729,7 +729,7 @@
      "value": 28
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-26T12:37:57.168Z",
@@ -739,7 +739,7 @@
    "text": "【琴音】雨の夜は、窓の音とベースだけで十分。今夜の1曲は「Rain on Glass」🌧\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #雨の日 #lofi #集中 #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-11-26T10:18:26.152Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-11-26-tiktok": {
    "id": "6b0807722c18150e10443b49",
@@ -872,7 +872,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.831Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-26T13:10:36.718Z",
@@ -882,7 +882,7 @@
    "text": "長女の琴音です🌙 夜が静かになったら、いっしょに #作業用BGM #lofi #七姉妹 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-11-26T10:18:26.506Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.831Z"
   },
   "2026-11-27-x": {
    "id": "6b095863658222306c02836b",
@@ -1141,7 +1141,7 @@
      "value": 34
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-27T12:38:00.387Z",
@@ -1151,7 +1151,7 @@
    "text": "【琴音】長女の琴音です。夜が静かになったら、いっしょに始めましょう🌙\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #lofi #勉強用BGM #夜更けの低音 #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-11-27T10:16:03.643Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-11-28-x": {
    "id": "6b0aa5c3c2d6ca610d99bafc",
@@ -1261,7 +1261,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-17T22:48:30.662Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-28T12:07:06.217Z",
@@ -1271,7 +1271,7 @@
    "text": "【麗奈】夜の街の灯りって、ジャズのコードみたいじゃない？ 今夜は少しだけ大人のビートで。\n#夜景 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-11-28T09:58:27.215Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-17T22:48:30.662Z"
   },
   "2026-11-28-instagram": {
    "id": "6b0aa5c367b58db22315f473",
@@ -1410,7 +1410,7 @@
      "value": 65
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-28T12:37:57.017Z",
@@ -1420,7 +1420,7 @@
    "text": "【凛】次女の凛。25分集中、5分休憩。……できるわよね？📚\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#勉強垢 #作業用BGM #ポモドーロ #lofi #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-11-28T09:58:27.688Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-11-28-tiktok": {
    "id": "6b0aa5c434e8321d0160c537",
@@ -1553,7 +1553,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.887Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-28T13:08:46.587Z",
@@ -1563,7 +1563,7 @@
    "text": "次女の凛。25分集中、5分休憩📚 #勉強垢 #作業用BGM #七姉妹 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-11-28T09:58:28.144Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.887Z"
   },
   "2026-11-29-x": {
    "id": "6b0bf731b0c89c1e6019574c",
@@ -1673,7 +1673,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-18T21:48:40.523Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-29T12:07:06.408Z",
@@ -1683,7 +1683,7 @@
    "text": "【栞】雨の音とページをめくる音。それだけで、夜はちょっと長くなる気がします☔ 今なに読んでますか？\n#読書 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-11-29T09:58:09.399Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-18T21:48:40.523Z"
   },
   "2026-11-29-tiktok": {
    "id": "6b0bf732c0909a5106067fd5",
@@ -1816,7 +1816,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.868Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-29T13:10:44.674Z",
@@ -1826,7 +1826,7 @@
    "text": "アナログの温かい音で、もうひと踏ん張り🎧 フルはYouTube「夜更けの低音」 #作業用BGM #chill #lofi ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-11-29T09:58:10.081Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.868Z"
   },
   "2026-11-30-x": {
    "id": "6b0d50430d16ebd1966b1327",
@@ -1936,7 +1936,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-19T20:48:50.813Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-30T12:07:07.580Z",
@@ -1946,7 +1946,7 @@
    "text": "【沙羅】今日いちばんがんばったこと、ひとつだけ教えて！ わたしは姉たちを起こしたこと☀️\n#作業用BGM #lofi",
    "via": "buffer",
    "createdAt": "2026-11-30T10:30:27.464Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-19T20:48:50.813Z"
   },
   "2026-11-30-instagram": {
    "id": "6b0d5044150bfaa95d9b3397",
@@ -2085,7 +2085,7 @@
      "value": 20
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-30T12:37:58.844Z",
@@ -2095,7 +2095,7 @@
    "text": "【琴音】もうひと踏ん張りの夜は、アナログの温かい音で。今夜の1曲は「Analog Glow」🎧\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #lofi #勉強用BGM #チルBGM #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-11-30T10:30:28.129Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-11-30-tiktok": {
    "id": "6b0d5044150bfaa95d9b3402",
@@ -2228,7 +2228,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.834Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-11-30T13:11:20.218Z",
@@ -2238,7 +2238,7 @@
    "text": "三女の麗奈。夜の街と大人のビート🌃 #作業用BGM #夜景 #七姉妹 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-11-30T10:30:28.635Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.834Z"
   },
   "2026-12-01-x": {
    "id": "6b0eaded1aaeadf702cacb2f",
@@ -2348,7 +2348,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-20T19:49:00.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-01T12:07:06.008Z",
@@ -2358,7 +2358,7 @@
    "text": "【澪】明け方の空って、青がいちばんやさしい時間なの。……もうすぐ、わたしの番みたい。\n#眠れない夜 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-01T11:22:20.984Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-20T19:49:00.521Z"
   },
   "2026-12-01-instagram": {
    "id": "6b0eaded84130680c0a46295",
@@ -2497,7 +2497,7 @@
      "value": 12
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-01T12:39:59.502Z",
@@ -2507,7 +2507,7 @@
    "text": "【麗奈】三女の麗奈よ。夜の街の灯りと、大人のビートを🌃\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#夜景 #作業用BGM #jazzhiphop #lofi #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-01T11:22:21.725Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-02-x": {
    "id": "6b0fff5ce555b876c8c9b1ef",
@@ -2617,7 +2617,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-21T18:49:10.539Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-02T12:07:16.071Z",
@@ -2627,7 +2627,7 @@
    "text": "【莉子】お姉ちゃんたち夜型すぎ！ わたしは朝のカフェ派です☕ 朝の作業BGMも、いつか作りたいな。\n#朝活 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-02T11:22:04.330Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-21T18:49:10.539Z"
   },
   "2026-12-02-tiktok": {
    "id": "6b0fff5d36ff560ac7a4ed68",
@@ -2760,7 +2760,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.836Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-02T13:09:25.980Z",
@@ -2770,7 +2770,7 @@
    "text": "四女の栞です。雨の音と本☔ #読書 #作業用BGM #七姉妹 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-02T11:22:05.022Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.836Z"
   },
   "2026-12-03-x": {
    "id": "6b1152999bed717b1231c82a",
@@ -2880,7 +2880,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-22T17:49:20.538Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-03T12:07:04.924Z",
@@ -2890,7 +2890,7 @@
    "text": "【琴音】妹たち、にぎやかでしょう。みんなで少しずつ曲を作っています。今週もいっしょにがんばろうね。\n#勉強用BGM #チルBGM",
    "via": "buffer",
    "createdAt": "2026-12-03T11:29:29.515Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-22T17:49:20.538Z"
   },
   "2026-12-03-instagram": {
    "id": "6b11529a9bed717b1231c85b",
@@ -3029,7 +3029,7 @@
      "value": 4
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-03T12:37:59.024Z",
@@ -3039,7 +3039,7 @@
    "text": "【栞】四女の栞です。雨の音と、ページをめくる音☔\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#読書 #作業用BGM #雨の日 #lofi #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-03T11:29:30.467Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-03-tiktok": {
    "id": "6b11529b4394b978731103b9",
@@ -3172,7 +3172,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.809Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-03T13:08:59.905Z",
@@ -3182,7 +3182,7 @@
    "text": "一日の終わりに、音がゆっくり消えていく🌙 フルはYouTube「夜更けの低音」 #作業用BGM #lofi #夜 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-03T11:29:31.388Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.809Z"
   },
   "2026-12-04-x": {
    "id": "6b1292f809786b2fd737528d",
@@ -3292,7 +3292,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-04T12:07:04.872Z",
@@ -3302,7 +3302,7 @@
    "text": "【凛】作業が進まない日は、「5分だけ」って決めて始めるの。5分たったら、たいてい続けられるから。\n#勉強垢 #勉強用BGM",
    "via": "buffer",
    "createdAt": "2026-12-04T10:16:24.767Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-04-instagram": {
    "id": "6b1292f9c5f2114be6a6d47d",
@@ -3441,7 +3441,7 @@
      "value": 11
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-04T12:38:00.459Z",
@@ -3451,7 +3451,7 @@
    "text": "【琴音】一日の終わりに、音がゆっくり消えていく夜。今夜の1曲は「Last Fade」🌙\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #夜 #lofi #チルBGM #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-04T10:16:25.493Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-05-x": {
    "id": "6b13e0c579316601d74ca599",
@@ -3561,7 +3561,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-05T12:07:05.501Z",
@@ -3571,7 +3571,7 @@
    "text": "【麗奈】12月の街、きらきらしてきたね。年末に向けて、ちゃんと自分にもごほうびを。\n#夜景 #勉強用BGM",
    "via": "buffer",
    "createdAt": "2026-12-05T10:00:37.439Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-05-instagram": {
    "id": "6b13e0c66bd34f6c347f1f99",
@@ -3710,7 +3710,7 @@
      "value": 12
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-05T12:39:58.975Z",
@@ -3720,7 +3720,7 @@
    "text": "【沙羅】五女の沙羅！今日もおつかれさま、もうひとがんばり！🌅\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #lofi #夕焼け #チルBGM #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-05T10:00:38.158Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-05-tiktok": {
    "id": "6b13e0c6e0bb41a28e4ef107",
@@ -3853,7 +3853,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.830Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-05T13:08:46.008Z",
@@ -3863,7 +3863,7 @@
    "text": "五女の沙羅！もうひとがんばり🌅 #作業用BGM #lofi #七姉妹 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-05T10:00:38.560Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.830Z"
   },
   "2026-12-06-x": {
    "id": "6b1532021c202fc1dc745749",
@@ -3973,7 +3973,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-06T12:07:03.041Z",
@@ -3983,7 +3983,7 @@
    "text": "【栞】眠る前に読む本は、ちょっとだけ難しいものを選びます。ほどよく眠くなるので📖\n#読書 #勉強用BGM",
    "via": "buffer",
    "createdAt": "2026-12-06T09:59:29.939Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-06-tiktok": {
    "id": "6b153202b4760ec00e6800d1",
@@ -4245,7 +4245,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-07T12:07:05.492Z",
@@ -4255,7 +4255,7 @@
    "text": "【沙羅】週末の夜ドライブ、BGMは何派？ わたしはボサノバ一択！\n#勉強用BGM #チルBGM",
    "via": "buffer",
    "createdAt": "2026-12-07T10:28:32.240Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-07-instagram": {
    "id": "6b168a5012d9c240cd3dfe25",
@@ -4394,7 +4394,7 @@
      "value": 6
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-07T12:37:59.432Z",
@@ -4404,7 +4404,7 @@
    "text": "【澪】六女の澪。明け方の空は、いちばんやさしい青なの……。\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#眠れない夜 #作業用BGM #睡眠用BGM #lofi #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-07T10:28:32.853Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-07-tiktok": {
    "id": "6b168a5112d9c240cd3dfe78",
@@ -4537,7 +4537,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.814Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-07T13:08:56.181Z",
@@ -4547,7 +4547,7 @@
    "text": "夜が静かになってからが、本番。Night Window🌙 フルはYouTube「夜更けの低音」 #作業用BGM #lofi #深夜 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-07T10:28:33.561Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.814Z"
   },
   "2026-12-08-x": {
    "id": "6b17d98cb410eafd65eb5f09",
@@ -4657,7 +4657,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-08T12:07:04.928Z",
@@ -4667,7 +4667,7 @@
    "text": "【澪】眠れない夜は、無理に眠ろうとしなくていいよ。音を聴いてたら、そのうち朝が来るから。\n#眠れない夜 #勉強用BGM",
    "via": "buffer",
    "createdAt": "2026-12-08T10:18:52.294Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-08-instagram": {
    "id": "6b17d98d7bafc6fa27dc5cba",
@@ -4806,7 +4806,7 @@
      "value": 6
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-08T12:38:01.016Z",
@@ -4816,7 +4816,7 @@
    "text": "【琴音】夜が静かになってからが、いちばん集中できる時間。今夜の1曲は「Night Window」🌙\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #深夜 #lofi #集中 #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-08T10:18:53.416Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-09-x": {
    "id": "6b1933a7d814485e6b42c4ed",
@@ -4926,7 +4926,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-09T12:07:01.854Z",
@@ -4936,7 +4936,7 @@
    "text": "【莉子】今日のラテアート、ハートが崩れてクマになった🐻 かわいいからセーフ！\n#朝活 #勉強用BGM",
    "via": "buffer",
    "createdAt": "2026-12-09T10:55:35.421Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-09-tiktok": {
    "id": "6b1933a88518de05f27b2149",
@@ -5069,7 +5069,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.823Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-09T13:09:28.913Z",
@@ -5079,7 +5079,7 @@
    "text": "七女の莉子！朝カフェで作業しよ☕ #朝活 #作業用BGM #七姉妹 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-09T10:55:36.230Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.823Z"
   },
   "2026-12-10-x": {
    "id": "6b1a8406955d5d0c761fff1b",
@@ -5189,7 +5189,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-10T12:07:02.328Z",
@@ -5199,7 +5199,7 @@
    "text": "【琴音】雨の夜は、ノートを開くだけで少し落ち着くの。今夜は何を書く？☔\n#作業用BGM #lofi",
    "via": "buffer",
    "createdAt": "2026-12-10T10:50:45.906Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-10-instagram": {
    "id": "6b1a8406492fc5dd49bc45e8",
@@ -5338,7 +5338,7 @@
      "value": 3
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-10T12:38:00.475Z",
@@ -5348,7 +5348,7 @@
    "text": "【莉子】七女の莉子です！朝のカフェで、いっしょに作業しよ☕\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#朝活 #作業用BGM #カフェ #lofi #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-10T10:50:46.796Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-10-tiktok": {
    "id": "6b1a8407b999e87ed7de13b5",
@@ -5481,7 +5481,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.833Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-10T13:08:53.304Z",
@@ -5491,7 +5491,7 @@
    "text": "雨の夜は、書きたいことが増える☔ #作業用BGM #雨の日 #lofi ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-10T10:50:47.326Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.833Z"
   },
   "2026-12-11-x": {
    "id": "6b1bd53be028284d39954664",
@@ -5601,7 +5601,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-11T12:07:22.068Z",
@@ -5611,7 +5611,7 @@
    "text": "【凛】机の上、片づけた？ 物がひとつ減るだけで、頭の中も少し静かになるわよ。\n#勉強垢 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-11T10:49:31.459Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-11-instagram": {
    "id": "6b1bd53cbaead1aa1bfcf402",
@@ -5750,7 +5750,7 @@
      "value": 5
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-11T12:38:01.225Z",
@@ -5760,7 +5760,7 @@
    "text": "【琴音】雨の夜は、書きたいことが増える気がするの☔\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #雨の日 #lofi #勉強用BGM #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-11T10:49:32.114Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-12-x": {
    "id": "6b1d21f0eb81417f37019e8b",
@@ -5870,7 +5870,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-12T12:07:04.873Z",
@@ -5880,7 +5880,7 @@
    "text": "【麗奈】がんばる夜ほど、ちょっといい飲み物を用意するの。気分から入るのも立派な作戦よ☕\n#夜景 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-12T10:29:04.459Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-12-instagram": {
    "id": "6b1d21f1f30f22d706bd19f0",
@@ -6002,14 +6002,14 @@
      "name": "Watch Time (min)",
      "type": "totalTimeWatched",
      "unit": "count",
-     "value": 0.23
+     "value": 0.32
     },
     {
      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
      "name": "Avg. Watch Time (sec)",
      "type": "averageTimeWatched",
      "unit": "count",
-     "value": 2.01
+     "value": 2.39
     },
     {
      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
@@ -6019,7 +6019,7 @@
      "value": 6
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-12T12:39:58.304Z",
@@ -6029,7 +6029,7 @@
    "text": "【琴音】指先が冷える夜も、音はあたたかく。今夜の1曲は「Brushed Hours」❄\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #冬 #lofi #チルBGM #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-12T10:29:05.329Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-12-tiktok": {
    "id": "6b1d21f1bc9ba00e325d4056",
@@ -6162,7 +6162,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.821Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-12T13:08:46.131Z",
@@ -6172,7 +6172,7 @@
    "text": "雪の夜は、ブラシのドラムとあったかい低音で❄ フルはYouTube「夜更けの低音」 #作業用BGM #冬 #lofi ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-12T10:29:05.738Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.821Z"
   },
   "2026-12-13-x": {
    "id": "6b1e74f357640054286f01a3",
@@ -6282,7 +6282,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-13T12:07:02.016Z",
@@ -6292,7 +6292,7 @@
    "text": "【栞】読みかけの本に、しおりをはさむ瞬間が好きです。続きがある、っていう安心感。\n#読書 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-13T10:35:31.025Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-13-tiktok": {
    "id": "6b1e74f3cc218f1d979aec1c",
@@ -6425,7 +6425,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.805Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-13T13:08:45.659Z",
@@ -6435,7 +6435,7 @@
    "text": "夜明け前の静かな30分🌅 #作業用BGM #朝活 #lofi ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-13T10:35:31.705Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.805Z"
   },
   "2026-12-14-x": {
    "id": "6b1fcc270b459dc07ee99353",
@@ -6545,7 +6545,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-14T12:07:22.379Z",
@@ -6555,7 +6555,7 @@
    "text": "【沙羅】夕焼けを見ると、今日もいい日だったなって思えるの。みんなの今日はどうだった？🌅\n#作業用BGM #lofi",
    "via": "buffer",
    "createdAt": "2026-12-14T10:59:51.839Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-14-instagram": {
    "id": "6b1fcc28e345135a9e2f0993",
@@ -6677,14 +6677,14 @@
      "name": "Watch Time (min)",
      "type": "totalTimeWatched",
      "unit": "count",
-     "value": 0.11
+     "value": 0.35
     },
     {
      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
      "name": "Avg. Watch Time (sec)",
      "type": "averageTimeWatched",
      "unit": "count",
-     "value": 1.62
+     "value": 4.2
     },
     {
      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
@@ -6694,7 +6694,7 @@
      "value": 4
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-14T12:39:58.813Z",
@@ -6704,7 +6704,7 @@
    "text": "【琴音】夜明け前の、静かな30分。いちばん好きな時間🌅\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #朝活 #lofi #夜明け #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-14T10:59:52.371Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-14-tiktok": {
    "id": "6b1fcc28276a44646a60a5d5",
@@ -6837,7 +6837,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.815Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-14T13:10:15.390Z",
@@ -6847,7 +6847,7 @@
    "text": "砂が落ちきるまで、もう少し⏳ #作業用BGM #集中 #lofi ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-14T10:59:52.869Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.815Z"
   },
   "2026-12-15-x": {
    "id": "6b211c0372da545c1b422df7",
@@ -6957,7 +6957,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-15T12:07:44.454Z",
@@ -6967,7 +6967,7 @@
    "text": "【澪】夢の中で、きれいなメロディを聴いた気がする。……起きたら忘れちゃった。\n#眠れない夜 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-15T10:52:51.654Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-15-instagram": {
    "id": "6b211c04d886d15729b8f4f8",
@@ -7106,7 +7106,7 @@
      "value": 6
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:47:26.095Z",
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-15T12:38:03.370Z",
@@ -7116,7 +7116,7 @@
    "text": "【琴音】砂が落ちきるまで、もう少しだけがんばろう⏳\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #集中 #ポモドーロ #lofi #桜崎七姉妹",
    "via": "buffer",
    "createdAt": "2026-12-15T10:52:52.487Z",
-   "updatedAt": "2026-12-16T23:47:26.095Z"
+   "updatedAt": "2026-12-23T16:48:34.361Z"
   },
   "2026-12-16-x": {
    "id": "6b22608d29912208559fe0b4",
@@ -7216,7 +7216,7 @@
      "name": "Impressions",
      "type": "impressions",
      "unit": "count",
-     "value": 0
+     "value": 1
     },
     {
      "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
@@ -7226,7 +7226,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-16T23:48:20.552Z",
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-16T12:07:50.544Z",
@@ -7236,7 +7236,7 @@
    "text": "【莉子】夜ふかしさんたち、ちゃんと朝ごはん食べてる？ 莉子は食パン2枚派です🍞\n#朝活 #作業用BGM",
    "via": "buffer",
    "createdAt": "2026-12-16T09:57:32.961Z",
-   "updatedAt": "2026-12-16T23:48:20.552Z"
+   "updatedAt": "2026-12-23T16:49:30.521Z"
   },
   "2026-12-16-tiktok": {
    "id": "6b22608d0a8d40d498cd74af",
@@ -7308,7 +7308,7 @@
    "contentItemId": null,
    "dueAt": "2026-12-16T13:07:00.000Z",
    "error": null,
-   "externalLink": "https://tiktok.com/@sakurazaki7.official/video/7719891849518828808",
+   "externalLink": "https://www.tiktok.com/@sakurazaki7.official/video/7719891849518828808?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "ideaId": null,
    "isCustomScheduled": true,
    "metrics": [
@@ -7369,7 +7369,7 @@
      "value": 0
     }
    ],
-   "metricsUpdatedAt": "2026-12-17T00:15:07.627Z",
+   "metricsUpdatedAt": "2026-12-23T20:47:05.861Z",
    "notificationStatus": null,
    "schedulingType": "automatic",
    "sentAt": "2026-12-16T13:29:40.972Z",
@@ -7379,7 +7379,2258 @@
    "text": "ペースは、このままでいい。Even Keel🌙 フルはYouTube「夜更けの低音」 #lofi #作業用BGM #勉強 ※AIで制作",
    "via": "buffer",
    "createdAt": "2026-12-16T09:57:33.785Z",
-   "updatedAt": "2026-12-17T00:15:07.627Z"
+   "updatedAt": "2026-12-23T20:47:05.861Z"
+  },
+  "2026-12-17-x": {
+   "id": "6b23b15e048c522fefc2909e",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-17T12:07:00.000Z",
+   "error": null,
+   "externalLink": "https://x.com/2123621221237739520/status/2133534691642798286",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-17T12:08:04.657Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【琴音】がんばりすぎた日は、何もしない30分も大事な作業だよ。お茶でもいれて、一曲だけ聴いていって🌙\n#勉強用BGM #チルBGM",
+   "via": "buffer",
+   "createdAt": "2026-12-17T09:54:38.314Z",
+   "updatedAt": "2026-12-23T16:49:30.521Z"
+  },
+  "2026-12-17-instagram": {
+   "id": "6b23b15f573435cf3378a30e",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1b5ece6dfde5f2b245e",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments",
+     "viewDms",
+     "manageDms"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc1b5ece6dfde5f2b245e_1795146166067",
+    "descriptor": "Instagram Professional Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://instagram.com/sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "engage",
+     "publish"
+    ],
+    "scopes": [
+     "instagram_business_basic",
+     "instagram_business_content_publish",
+     "instagram_business_manage_insights",
+     "instagram_business_manage_comments"
+    ]
+   },
+   "channelId": "6affc1b5ece6dfde5f2b245e",
+   "channelService": "instagram",
+   "contentItemId": null,
+   "dueAt": "2026-12-17T12:37:00.000Z",
+   "error": null,
+   "externalLink": "https://www.instagram.com/reel/DhDMbpkTs8z/",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+     "name": "Views",
+     "type": "views",
+     "unit": "count",
+     "value": 11
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+     "name": "Saves",
+     "type": "saves",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "Total time watched in minutes",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 4.67
+    },
+    {
+     "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 40.03
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 7
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-17T12:37:58.527Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【琴音】急がなくていいよ。このテンポのまま、もう少しだけ。今夜の1曲は「Even Keel」🌙\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #lofi #勉強用BGM #深夜 #桜崎七姉妹",
+   "via": "buffer",
+   "createdAt": "2026-12-17T09:54:39.591Z",
+   "updatedAt": "2026-12-23T16:48:34.361Z"
+  },
+  "2026-12-17-tiktok": {
+   "id": "6b23b1602a6f32de5b48e999",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc201ece6dfde5f2b2644",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc201ece6dfde5f2b2644_1795146242554",
+    "descriptor": "TikTok Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://tiktok.com/@sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "publish"
+    ],
+    "scopes": [
+     "user.info.username",
+     "user.insights",
+     "video.list",
+     "video.publish",
+     "user.info.basic",
+     "comment.list",
+     "comment.list.manage",
+     "user.info.stats",
+     "video.insights"
+    ]
+   },
+   "channelId": "6affc201ece6dfde5f2b2644",
+   "channelService": "tiktok",
+   "contentItemId": null,
+   "dueAt": "2026-12-17T13:07:00.000Z",
+   "error": null,
+   "externalLink": "https://www.tiktok.com/@sakurazaki7.official/video/7720259287477406984?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+     "name": "Video Views",
+     "type": "views",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The total time people spent watching your video, added up over every view.",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T20:47:05.790Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-17T13:10:37.943Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "眠くなるまで、もう一章だけ📖 #読書 #作業用BGM #lofi ※AIで制作",
+   "via": "buffer",
+   "createdAt": "2026-12-17T09:54:40.084Z",
+   "updatedAt": "2026-12-23T20:47:05.790Z"
+  },
+  "2026-12-18-x": {
+   "id": "6b250280ca3630c14d741906",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-18T12:07:00.000Z",
+   "error": null,
+   "externalLink": "https://x.com/2123621221237739520/status/2133897340956147941",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-18T12:09:06.914Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【凛】今日の目標、ひとつだけ書いてから始めて。全部やろうとすると、ひとつも終わらないから。\n#勉強垢 #勉強用BGM",
+   "via": "buffer",
+   "createdAt": "2026-12-18T09:53:04.497Z",
+   "updatedAt": "2026-12-23T16:49:30.521Z"
+  },
+  "2026-12-18-instagram": {
+   "id": "6b25028147b7af460675f827",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1b5ece6dfde5f2b245e",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments",
+     "viewDms",
+     "manageDms"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc1b5ece6dfde5f2b245e_1795146166067",
+    "descriptor": "Instagram Professional Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://instagram.com/sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "engage",
+     "publish"
+    ],
+    "scopes": [
+     "instagram_business_basic",
+     "instagram_business_content_publish",
+     "instagram_business_manage_insights",
+     "instagram_business_manage_comments"
+    ]
+   },
+   "channelId": "6affc1b5ece6dfde5f2b245e",
+   "channelService": "instagram",
+   "contentItemId": null,
+   "dueAt": "2026-12-18T12:37:00.000Z",
+   "error": null,
+   "externalLink": "https://www.instagram.com/reel/DhFxOuzx7Nu/",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+     "name": "Views",
+     "type": "views",
+     "unit": "count",
+     "value": 11
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+     "name": "Saves",
+     "type": "saves",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "Total time watched in minutes",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0.32
+    },
+    {
+     "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 2.14
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 8
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:48:34.361Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-18T12:38:00.873Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【琴音】眠くなるまで、もう一章だけ📖\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#読書 #作業用BGM #lofi #夜 #桜崎七姉妹",
+   "via": "buffer",
+   "createdAt": "2026-12-18T09:53:05.177Z",
+   "updatedAt": "2026-12-23T16:48:34.361Z"
+  },
+  "2026-12-19-x": {
+   "id": "6b26519587352906be147752",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-19T12:07:00.000Z",
+   "error": null,
+   "externalLink": "https://x.com/2123621221237739520/status/2134259213543100879",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 1
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-19T12:07:04.094Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【麗奈】窓の外の夜景を見ながら作業すると、少しだけ主人公になれる気がしない？🌃\n#夜景 #勉強用BGM",
+   "via": "buffer",
+   "createdAt": "2026-12-19T09:42:45.510Z",
+   "updatedAt": "2026-12-23T16:49:30.521Z"
+  },
+  "2026-12-19-instagram": {
+   "id": "6b2651964d1fecd24a9e8d84",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1b5ece6dfde5f2b245e",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments",
+     "viewDms",
+     "manageDms"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc1b5ece6dfde5f2b245e_1795146166067",
+    "descriptor": "Instagram Professional Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://instagram.com/sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "engage",
+     "publish"
+    ],
+    "scopes": [
+     "instagram_business_basic",
+     "instagram_business_content_publish",
+     "instagram_business_manage_insights",
+     "instagram_business_manage_comments"
+    ]
+   },
+   "channelId": "6affc1b5ece6dfde5f2b245e",
+   "channelService": "instagram",
+   "contentItemId": null,
+   "dueAt": "2026-12-19T12:37:00.000Z",
+   "error": null,
+   "externalLink": "https://www.instagram.com/reel/DhIWBflTs95/",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+     "name": "Views",
+     "type": "views",
+     "unit": "count",
+     "value": 7
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+     "name": "Saves",
+     "type": "saves",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "Total time watched in minutes",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0.2
+    },
+    {
+     "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 2.02
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 5
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:48:34.360Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-19T12:37:58.260Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【琴音】振り返ると、街の灯りがやさしく見える夜🌃\n3時間の作業用BGMはプロフィールのリンクから。\n※キャラクター・楽曲はAI（ChatGPT／Suno）で制作しています\n#作業用BGM #夜景 #lofi #チルBGM #桜崎七姉妹",
+   "via": "buffer",
+   "createdAt": "2026-12-19T09:42:46.186Z",
+   "updatedAt": "2026-12-23T16:48:34.360Z"
+  },
+  "2026-12-19-tiktok": {
+   "id": "6b265196d0c4ec9f2a4f41bc",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc201ece6dfde5f2b2644",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc201ece6dfde5f2b2644_1795146242554",
+    "descriptor": "TikTok Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://tiktok.com/@sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "publish"
+    ],
+    "scopes": [
+     "user.info.username",
+     "user.insights",
+     "video.list",
+     "video.publish",
+     "user.info.basic",
+     "comment.list",
+     "comment.list.manage",
+     "user.info.stats",
+     "video.insights"
+    ]
+   },
+   "channelId": "6affc201ece6dfde5f2b2644",
+   "channelService": "tiktok",
+   "contentItemId": null,
+   "dueAt": "2026-12-19T13:07:00.000Z",
+   "error": null,
+   "externalLink": "https://www.tiktok.com/@sakurazaki7.official/video/7721000947589090580?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+     "name": "Video Views",
+     "type": "views",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The total time people spent watching your video, added up over every view.",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T20:47:05.819Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-19T13:08:45.657Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "街の灯りがやさしい夜🌃 #作業用BGM #夜景 #lofi ※AIで制作",
+   "via": "buffer",
+   "createdAt": "2026-12-19T09:42:46.571Z",
+   "updatedAt": "2026-12-23T20:47:05.819Z"
+  },
+  "2026-12-20-x": {
+   "id": "6b27a2e98853afb10b209c9d",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-20T12:07:00.000Z",
+   "error": null,
+   "externalLink": "https://x.com/2123621221237739520/status/2134621591581368745",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 3
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-20T12:07:01.712Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【栞】雨の日は、紅茶を濃いめにいれます。……音楽は、もちろん静かなもので。\n#読書 #勉強用BGM",
+   "via": "buffer",
+   "createdAt": "2026-12-20T09:42:01.557Z",
+   "updatedAt": "2026-12-23T16:49:30.521Z"
+  },
+  "2026-12-20-tiktok": {
+   "id": "6b27a2ea425e7504c495c880",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc201ece6dfde5f2b2644",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc201ece6dfde5f2b2644_1795146242554",
+    "descriptor": "TikTok Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://tiktok.com/@sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "publish"
+    ],
+    "scopes": [
+     "user.info.username",
+     "user.insights",
+     "video.list",
+     "video.publish",
+     "user.info.basic",
+     "comment.list",
+     "comment.list.manage",
+     "user.info.stats",
+     "video.insights"
+    ]
+   },
+   "channelId": "6affc201ece6dfde5f2b2644",
+   "channelService": "tiktok",
+   "contentItemId": null,
+   "dueAt": "2026-12-20T13:07:00.000Z",
+   "error": null,
+   "externalLink": "https://www.tiktok.com/@sakurazaki7.official/video/7721372052417989909?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+     "name": "Video Views",
+     "type": "views",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The total time people spent watching your video, added up over every view.",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T20:47:05.817Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-20T13:08:49.929Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "コーヒーをいれて、テープの音でひと息☕ フルはYouTube「夜更けの低音」 #lofi #作業用BGM #カフェ ※AIで制作",
+   "via": "buffer",
+   "createdAt": "2026-12-20T09:42:02.479Z",
+   "updatedAt": "2026-12-23T20:47:05.817Z"
+  },
+  "2026-12-22-x": {
+   "id": "6b2975ec98a1fe2d5a717177",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-22T12:07:00.000Z",
+   "error": null,
+   "externalLink": "https://x.com/2123621221237739520/status/2135346371964137636",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-22T12:07:02.780Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【澪】夜と朝のあいだって、時間がゆっくり流れてる気がしない？\n#眠れない夜 #勉強用BGM",
+   "via": "buffer",
+   "createdAt": "2026-12-21T18:54:36.757Z",
+   "updatedAt": "2026-12-23T16:49:30.521Z"
+  },
+  "2026-12-22-instagram": {
+   "id": "6b2975ed98a1fe2d5a717320",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1b5ece6dfde5f2b245e",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments",
+     "viewDms",
+     "manageDms"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc1b5ece6dfde5f2b245e_1795146166067",
+    "descriptor": "Instagram Professional Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://instagram.com/sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "engage",
+     "publish"
+    ],
+    "scopes": [
+     "instagram_business_basic",
+     "instagram_business_content_publish",
+     "instagram_business_manage_insights",
+     "instagram_business_manage_comments"
+    ]
+   },
+   "channelId": "6affc1b5ece6dfde5f2b245e",
+   "channelService": "instagram",
+   "contentItemId": null,
+   "dueAt": "2026-12-22T12:37:00.000Z",
+   "error": null,
+   "externalLink": "https://www.instagram.com/reel/DhQEaZBhqkm/",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+     "name": "Views",
+     "type": "views",
+     "unit": "count",
+     "value": 5
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+     "name": "Saves",
+     "type": "saves",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "Total time watched in minutes",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0.26
+    },
+    {
+     "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 3.11
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 4
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:48:34.360Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-22T12:38:01.624Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【琴音】テープのような、少しざらっとしたあたたかさ。今夜の1曲は「Tape Warmth」☕\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #lofi #カフェ #チルBGM #桜崎七姉妹",
+   "via": "buffer",
+   "createdAt": "2026-12-21T18:54:37.483Z",
+   "updatedAt": "2026-12-23T16:48:34.360Z"
+  },
+  "2026-12-23-x": {
+   "id": "6b2aa8745f2e5db461a67ce8",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-23T12:07:00.000Z",
+   "error": null,
+   "externalLink": "https://x.com/2123621221237739520/status/2135708885625249850",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:49:30.521Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-23T12:07:32.848Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "【莉子】朝の光の中で聴くローファイも、すっごくいいんだよ！ 早起きした人、いる？\n#朝活 #勉強用BGM",
+   "via": "buffer",
+   "createdAt": "2026-12-22T16:42:28.166Z",
+   "updatedAt": "2026-12-23T16:49:30.521Z"
+  },
+  "2026-12-23-tiktok": {
+   "id": "6b2aa8758b405fb432e9d9bc",
+   "allowedActions": [
+    "viewPost",
+    "sharePostLink",
+    "copyPostLink",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "updateShopGridLink"
+   ],
+   "channel": {
+    "id": "6affc201ece6dfde5f2b2644",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc201ece6dfde5f2b2644_1795146242554",
+    "descriptor": "TikTok Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://tiktok.com/@sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "publish"
+    ],
+    "scopes": [
+     "user.info.username",
+     "user.insights",
+     "video.list",
+     "video.publish",
+     "user.info.basic",
+     "comment.list",
+     "comment.list.manage",
+     "user.info.stats",
+     "video.insights"
+    ]
+   },
+   "channelId": "6affc201ece6dfde5f2b2644",
+   "channelService": "tiktok",
+   "contentItemId": null,
+   "dueAt": "2026-12-23T13:07:00.000Z",
+   "error": null,
+   "externalLink": "https://www.tiktok.com/@sakurazaki7.official/video/7722485433388600596?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+     "name": "Video Views",
+     "type": "views",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The total time people spent watching your video, added up over every view.",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T20:47:05.807Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": "2026-12-23T13:09:15.468Z",
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "sent",
+   "text": "ぼやけた街の灯りと、静かなビート🌃 フルはYouTube「夜更けの低音」 #lofi #作業用BGM #夜景 ※AIで制作",
+   "via": "buffer",
+   "createdAt": "2026-12-22T16:42:29.538Z",
+   "updatedAt": "2026-12-23T20:47:05.807Z"
+  },
+  "2026-12-24-x": {
+   "id": "6b2bf81f9861242f5750ad26",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "channel": {
+    "id": "6affc1ecece6dfde5f2b25a6",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://pbs.twimg.com/profile_images/2123621620438945792/hzO7Hn58_normal.png",
+    "descriptor": "X Free Profile",
+    "displayName": "sakurazaki7_bgm",
+    "externalLink": "https://twitter.com/sakurazaki7_bgm",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7_bgm",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "publish"
+    ],
+    "scopes": []
+   },
+   "channelId": "6affc1ecece6dfde5f2b25a6",
+   "channelService": "twitter",
+   "contentItemId": null,
+   "dueAt": "2026-12-24T12:07:00.000Z",
+   "error": null,
+   "externalLink": null,
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on X. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "Also called Retweets on X. This shows how many times your post was reposted by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Reposts",
+     "type": "reposts",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shown on screen. This can include multiple views by the same person. Useful for spotting how often your content gets surfaced.",
+     "name": "Impressions",
+     "type": "impressions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times people clicked on your post or link. Shows when your content drives action beyond the channel it's on.",
+     "name": "Clicks",
+     "type": "clicks",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:34:39.215Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": null,
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "scheduled",
+   "text": "【琴音】3時間ずっと集中しなくていいの。途中で休んでも、音はちゃんと待ってるから。\nhttps://youtu.be/VBABK38ihog\n#作業用BGM #lofi",
+   "via": "buffer",
+   "createdAt": "2026-12-23T16:34:38.923Z",
+   "updatedAt": "2026-12-23T16:34:39.234Z"
+  },
+  "2026-12-24-instagram": {
+   "id": "6b2bf820f32c7232f937f2ce",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "channel": {
+    "id": "6affc1b5ece6dfde5f2b245e",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments",
+     "viewDms",
+     "manageDms"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc1b5ece6dfde5f2b245e_1795146166067",
+    "descriptor": "Instagram Professional Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://instagram.com/sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "analyze",
+     "engage",
+     "publish"
+    ],
+    "scopes": [
+     "instagram_business_basic",
+     "instagram_business_content_publish",
+     "instagram_business_manage_insights",
+     "instagram_business_manage_comments"
+    ]
+   },
+   "channelId": "6affc1b5ece6dfde5f2b245e",
+   "channelService": "instagram",
+   "contentItemId": null,
+   "dueAt": "2026-12-24T12:37:00.000Z",
+   "error": null,
+   "externalLink": null,
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": null,
+   "metricsUpdatedAt": "2026-12-23T16:34:40.011Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": null,
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "scheduled",
+   "text": "【琴音】窓の向こうの灯りが、少しぼやけて見える夜。今夜の1曲は「Muffled Lights」🌃\n3時間のフルバージョンはプロフィールのリンクから。\n※楽曲・映像はAI（Suno／ChatGPT）で制作しています\n#作業用BGM #夜景 #lofi #集中 #桜崎七姉妹",
+   "via": "buffer",
+   "createdAt": "2026-12-23T16:34:40.000Z",
+   "updatedAt": "2026-12-23T16:34:40.026Z"
+  },
+  "2026-12-24-tiktok": {
+   "id": "6b2bf820dd84ee16c208880c",
+   "allowedActions": [
+    "publishPostNow",
+    "updatePost",
+    "movePostToDraft",
+    "publishPostNext",
+    "updatePostSchedule",
+    "removePostScheduledTime",
+    "updatePostTags",
+    "addPostNote",
+    "duplicatePost",
+    "deletePost",
+    "updateShopGridLink",
+    "createPostRecurrence"
+   ],
+   "channel": {
+    "id": "6affc201ece6dfde5f2b2644",
+    "allowedActions": [
+     "reconnectChannel",
+     "manageIntegrations",
+     "removeChannel",
+     "backfillChannel",
+     "viewChannel",
+     "viewCapabilities",
+     "manageCapabilities",
+     "viewInsights",
+     "exportInsights",
+     "interactWithTakeaways",
+     "viewUpdates",
+     "viewPublish",
+     "readUpdates",
+     "manageUpdates",
+     "scheduleUpdates",
+     "approvePosts",
+     "managePostingSchedule",
+     "manageChannelSettings",
+     "shuffleQueue",
+     "emptyQueue",
+     "cleanQueue",
+     "deleteDrafts",
+     "viewComments",
+     "manageComments"
+    ],
+    "avatar": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6affc201ece6dfde5f2b2644_1795146242554",
+    "descriptor": "TikTok Account",
+    "displayName": "sakurazaki7.official",
+    "externalLink": "https://tiktok.com/@sakurazaki7.official",
+    "hasActiveMemberDevice": false,
+    "isDisconnected": false,
+    "isLocked": false,
+    "isNew": false,
+    "isQueuePaused": false,
+    "name": "sakurazaki7.official",
+    "organizationId": "6affc111ef844bc5a2e54981",
+    "products": [
+     "publish"
+    ],
+    "scopes": [
+     "user.info.username",
+     "user.insights",
+     "video.list",
+     "video.publish",
+     "user.info.basic",
+     "comment.list",
+     "comment.list.manage",
+     "user.info.stats",
+     "video.insights"
+    ]
+   },
+   "channelId": "6affc201ece6dfde5f2b2644",
+   "channelService": "tiktok",
+   "contentItemId": null,
+   "dueAt": "2026-12-24T13:07:00.000Z",
+   "error": null,
+   "externalLink": null,
+   "ideaId": null,
+   "isCustomScheduled": true,
+   "metrics": [
+    {
+     "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+     "name": "Reactions",
+     "type": "reactions",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+     "name": "Comments",
+     "type": "comments",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+     "name": "Eng. Rate",
+     "type": "engagementRate",
+     "unit": "percentage",
+     "value": 0
+    },
+    {
+     "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+     "name": "Video Views",
+     "type": "views",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+     "name": "Shares",
+     "type": "shares",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+     "name": "Reach",
+     "type": "reach",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "The total time people spent watching your video, added up over every view.",
+     "name": "Watch Time (min)",
+     "type": "totalTimeWatched",
+     "unit": "count",
+     "value": 0
+    },
+    {
+     "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+     "name": "Avg. Watch Time (sec)",
+     "type": "averageTimeWatched",
+     "unit": "count",
+     "value": 0
+    }
+   ],
+   "metricsUpdatedAt": "2026-12-23T16:34:40.699Z",
+   "notificationStatus": null,
+   "schedulingType": "automatic",
+   "sentAt": null,
+   "sharedNow": false,
+   "shareMode": "customScheduled",
+   "status": "scheduled",
+   "text": "今日はここまで。Calm Ending🌙 フルはYouTube「夜更けの低音」 #lofi #作業用BGM #おやすみ ※AIで制作",
+   "via": "buffer",
+   "createdAt": "2026-12-23T16:34:40.684Z",
+   "updatedAt": "2026-12-23T16:34:40.720Z"
   }
  }
 }
